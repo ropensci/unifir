@@ -1,5 +1,7 @@
 # unifir (development version)
 
+* Remove the unused `styler` package suggestion (#20).
+
 # unifir 0.2.4
 
 * New `print.unifir_script` method hides some of the R6 internals backing the

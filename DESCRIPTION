@@ -36,7 +36,6 @@ Suggests:
     lintr,
     pkgdown,
     rmarkdown,
-    styler,
     testthat (>= 3.0.0),
     terra,
     sf
